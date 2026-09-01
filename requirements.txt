@@ -1,0 +1,18 @@
+# Credit Card Customer & Lending Strategy Analytics
+# Tested with Python 3.11-3.14. Pinned to the versions used to build the project.
+pandas==3.0.5
+numpy==2.5.2
+scikit-learn==1.9.0
+scipy==1.18.1
+plotly==7.0.0
+streamlit==1.62.0
+pytest==9.1.1
+
+# Notebook (notebooks/exploratory_analysis.ipynb) - optional
+matplotlib==3.11.1
+notebook==7.5.7
+
+# Notes:
+# - SQLite is used via the Python standard library (sqlite3) - no install needed.
+# - If you hit a wheel/build issue on a very new Python, a slightly older
+#   pandas/numpy pair will also work; the code uses no bleeding-edge APIs.
