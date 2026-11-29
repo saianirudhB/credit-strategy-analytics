@@ -202,7 +202,7 @@ def main() -> dict[str, Any]:
 
     results: dict[str, Any] = {
         "_notice": (
-            "Synthetic data. Illustrative only. Not Capital One customers, "
+            "Synthetic data. Illustrative only. Not real customers, "
             "systems or policies."
         ),
         "portfolio_overview": portfolio_overview(customers, transactions, accounts),

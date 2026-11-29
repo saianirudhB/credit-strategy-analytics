@@ -290,7 +290,7 @@ def write_report(results: list[CheckResult]) -> None:
         "# Data Quality Report",
         "",
         "> Portfolio project using synthetic data. Results are illustrative and do "
-        "not represent Capital One customers, systems or policies.",
+        "not represent real customers, systems or policies.",
         "",
         f"_Generated: {datetime.now():%Y-%m-%d %H:%M}_",
         "",

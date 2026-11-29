@@ -4,7 +4,7 @@
 SYNTHETIC DATA NOTICE
 ============================================================================
 Every row produced by this script is randomly generated. It does NOT come
-from Capital One or any other bank, and it does not describe real people,
+from any real bank, and it does not describe real people,
 real accounts or real spending. It exists only to demonstrate an analytics
 workflow for a portfolio project.
 ============================================================================

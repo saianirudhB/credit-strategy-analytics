@@ -24,7 +24,7 @@ Segment definitions (evaluated top to bottom; first match wins)
 6. Low Engagement - monthly_spend in the bottom 25% and utilisation < 30%.
 7. Core - everyone else (mid value, manageable risk).
 
-VALUE PROXY - all coefficients are illustrative assumptions, not Capital One
+VALUE PROXY - all coefficients are illustrative assumptions, not real bank
 economics. See README "Limitations".
 """
 
