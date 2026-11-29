@@ -2,7 +2,7 @@
 
 > **Portfolio project using synthetic data.** Every figure in this report is
 > calculated from a randomly generated dataset produced by the code in this
-> repository. Nothing here represents Capital One (or any other organisation's)
+> repository. Nothing here represents any real organisation's
 > customers, systems, models or policies. The analysis is a demonstration of
 > method, not a business result.
 
