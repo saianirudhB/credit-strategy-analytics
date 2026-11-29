@@ -75,4 +75,4 @@ reports/     written strategy report
 - The scenario results depend on assumptions about how customers react.
 
 Saianirudh Boorla
-[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla/)
+[LinkedIn](https://www.linkedin.com/in/sai-anirudh-boorla-17a110142/)
