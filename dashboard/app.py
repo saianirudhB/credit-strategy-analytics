@@ -1,7 +1,7 @@
 """Credit Card Customer & Lending Strategy Analytics - Streamlit dashboard.
 
 Portfolio project using SYNTHETIC data. Results are illustrative and do NOT
-represent Capital One customers, systems or policies.
+represent real customers, systems or policies.
 
 Launch:  streamlit run dashboard/app.py
 (Run the pipeline first:  python -m src.run_pipeline)
@@ -28,7 +28,7 @@ st.set_page_config(
 
 SYNTHETIC_NOTE = (
     "**Portfolio project using synthetic data. Results are illustrative and do "
-    "not represent Capital One customers, systems or policies.**"
+    "not represent real customers, systems or policies.**"
 )
 
 PLOTLY_TEMPLATE = "plotly_white"
