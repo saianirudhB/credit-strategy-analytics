@@ -2,7 +2,7 @@
 -- customer_analysis.sql
 -- Customer-level demographics, value and segmentation analysis.
 --
--- Portfolio project using SYNTHETIC data. Illustrative only - not Capital One
+-- Portfolio project using SYNTHETIC data. Illustrative only - not real
 -- customers, systems or policies.
 --
 -- Run:  sqlite3 data/processed/credit_strategy.db < sql/customer_analysis.sql
